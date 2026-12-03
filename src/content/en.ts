@@ -4,7 +4,7 @@ export const en: Dictionary = {
   meta: {
     title: "Takafumi Masuno | Frontend Engineer",
     description:
-      "Portfolio of Takafumi Masuno, a frontend engineer building business applications with React and TypeScript across finance, education, housing, logistics, and e-commerce.",
+      "Portfolio of Takafumi Masuno, a frontend engineer building business applications with React and TypeScript across finance, education, housing, logistics, and gaming.",
   },
   nav: {
     about: "About",
@@ -23,8 +23,8 @@ export const en: Dictionary = {
   about: {
     heading: "About",
     paragraphs: [
-      "I'm a frontend engineer at an IT services firm, working on client projects. I started my career in software testing in 2019, and since 2021 I've focused on frontend development with React, Angular, and TypeScript, working on systems in finance, education, housing, logistics, and e-commerce.",
-      "Today I work on a team practicing AI-assisted, spec-driven development, where I handle everything from requirements definition to implementation. I take a product-minded approach — for example, analyzing GA4 data to find and propose the features users need.",
+      "I'm a frontend engineer at an IT services firm, working on client projects. I started my career in software testing in 2019, and since 2021 I've focused on frontend development with React, Angular, and TypeScript, working on systems in finance, education, housing, logistics, and gaming.",
+      "Today I'm the lead frontend developer on two projects: a new game distribution platform and a business app for the trucking industry. Beyond building AI-driven development workflows centered on Claude Code, I use GA4 and database metrics to find problems, propose and ship improvements, and check the results after release.",
       "I like to try new technologies hands-on, and when something is unclear, I dig in until I understand it. The eye for detail I built in software testing shapes how I work, and I care about delivering high-quality software.",
     ],
     strengthsHeading: "Strengths",
@@ -35,7 +35,7 @@ export const en: Dictionary = {
       },
       {
         title: "Product mindset",
-        body: "Proposing features based on data, and building the workflows that power AI-driven development.",
+        body: "Finding problems in the metrics, then proposing, shipping, and measuring improvements. Building the workflows that power AI-driven development.",
       },
       {
         title: "Commitment to quality",
@@ -49,7 +49,7 @@ export const en: Dictionary = {
     lessThanYear: "< 1 yr",
     notes: {
       aws: "Mainly deployment and day-to-day use",
-      go: "Partial backend work",
+      go: "Built APIs for some features",
       python: "About 3 months at work, plus personal projects",
     },
     librariesHeading: "Libraries and tools used at work",
@@ -64,23 +64,32 @@ export const en: Dictionary = {
       achievements: "Highlights",
     },
     items: {
-      "game-ec": {
-        industry: "E-commerce (Gaming)",
-        title: "Gaming e-commerce site",
+      "logistics-app": {
+        industry: "Logistics",
+        title: "Business app for the trucking industry",
         summary:
-          "Development of an e-commerce site for gaming products, on a team practicing AI-assisted, spec-driven development.",
-        role: "Requirements definition through implementation / Frontend developer (with some backend work)",
+          "Development of a business app for the trucking industry (SPA with a serverless API), on a team practicing AI-assisted, spec-driven development.",
+        role: "Basic design through integration testing / Lead frontend developer",
         achievements:
-          "Analyzed GA4 data to plan and propose new features. Continuously improve and adopt the skills and workflows that keep AI-driven development running.",
+          "Built the user-facing and admin screens and 10 master data screens, from writing the specs through implementation and testing. Migrated authentication to HttpOnly cookies in stages, and set up CI/CD with automated E2E tests, visual regression tests, and database migrations. Created AI code review skills and shared them with the team.",
+      },
+      "game-ec": {
+        industry: "Gaming",
+        title: "New game distribution platform",
+        summary:
+          "New build of a game distribution platform for smartphones, on a team practicing AI-assisted, spec-driven development.",
+        role: "Basic design through integration testing / Lead frontend developer (API and infrastructure for some features)",
+        achievements:
+          "Handle specs (OpenSpec), implementation, and review through AI-driven development centered on Claude Code. Designed GA4 tracking, and repeatedly find problems in GA4 and database metrics, then propose, ship, and measure improvements. Also worked on PWA and web push, SEO, and error monitoring with Sentry.",
       },
       logistics: {
         industry: "Logistics",
         title: "Dispatch and accounting system replacement",
         summary:
           "Replacement of a dispatch management system and an accounting system for a trucking company (2 categories, 10 subcategories, 62 screens).",
-        role: "Detailed design (master data screens) through implementation, scenario testing, and deployment / Frontend owner (mostly solo)",
+        role: "Detailed design (master data screens) through implementation, scenario testing, deployment, and maintenance / Frontend owner (mostly solo)",
         achievements:
-          "Handled everything from library selection to deployment on AWS on my own. Built reporting features with React-PDF. Learned the domain knowledge of the trucking business.",
+          "Handled everything from library selection to deployment on AWS on my own. Built reporting features with React-PDF. Set up CI/CD and strengthened security (OIDC, Terraform). Fix bugs and maintain the system after release. Learned the domain knowledge of the trucking business.",
       },
       housing: {
         industry: "Housing",

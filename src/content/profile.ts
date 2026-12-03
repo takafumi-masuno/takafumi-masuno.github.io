@@ -43,6 +43,25 @@ export type CareerData = {
 /** 職務経歴（新しい順） */
 export const careers: readonly CareerData[] = [
   {
+    // 物流のリプレイス（logistics）と同じ顧客の別案件
+    id: "logistics-app",
+    period: { start: "2026-05", end: null },
+    tech: [
+      "React",
+      "TypeScript",
+      "Vite",
+      "Hono",
+      "Zod",
+      "PostgreSQL",
+      "Vitest",
+      "Playwright",
+      "AWS",
+      "Claude Code",
+      "Codex",
+      "OpenSpec",
+    ],
+  },
+  {
     id: "game-ec",
     period: { start: "2025-11", end: null },
     tech: [
@@ -54,14 +73,20 @@ export const careers: readonly CareerData[] = [
       "TanStack Query",
       "React Hook Form",
       "Valibot",
-      "NextAuth.js v5",
+      "NextAuth.js",
       "next-intl",
       "Vitest",
       "React Testing Library",
       "Playwright",
       "Biome",
       "Go",
+      "Echo",
       "AWS",
+      "Terraform",
+      "Sentry",
+      "GA4",
+      "Claude Code",
+      "OpenSpec",
     ],
   },
   {
@@ -78,7 +103,10 @@ export const careers: readonly CareerData[] = [
       "SWR",
       "React-PDF",
       "Vitest",
+      "NestJS",
       "AWS",
+      "Terraform",
+      "Sentry",
     ],
   },
   {
